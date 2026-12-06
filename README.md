@@ -27,7 +27,8 @@ To design an AI-powered chatbot that assists customers with product troubleshoot
 3. Missing Word Prompting
 4. Preceding Question Prompting
 
-## Explanation of Prompt Types with Examples
+## Explanation of Prompt Types
+
 1. Straightforward Prompting
 ```
 Definition:
@@ -186,6 +187,7 @@ If it still does not work, note the product model, any error message or blinking
 ```
 
 **Comparative Evaluation of AI Tools**
+
 The same prompts can be tested using two AI tools: ChatGPT and Google Gemini.
 
 The following table provides an illustrative comparison of their expected outputs.
@@ -215,5 +217,7 @@ Both ChatGPT and Google Gemini can perform all four prompting techniques effecti
 
 Result: The various types of Prompts are executed successfully with generated the report.
 
-# Result: Thus the Prompts were exected succcessfully.
+# Result: 
+
+Thus the Prompts were exected succcessfully.
 
